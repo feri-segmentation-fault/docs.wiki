@@ -1,3 +1,5 @@
+# Uporabniške zahteve
+
 Kot uporabnik želim imeti __pregled nad statistiko o prometnih nesrečah__, ki so se v preteklosti dogajale na izbrani lokaciji. Podatki naj bodo predstavljeni v obliki grafov. To vključuje statistiko o tem, kdo povzroča največ nesreč, kakšni so rezultati teh nesreč (samo materialna škoda, poškodbe, smrtne žrtve) in kakšne so okoliščine prometnih nesreč. S temi podatki bi lahko povečali nivo pazljivosti na cesti ob podobnih situacijah, kot takrat, ko so se zgodile nesreče.
 
 Kot uporabnik želim imeti na mapi __pregled nad kriznimi odseki glede na statistiko iz preteklih let__. Želim imeti možnost dodajati različne parametre/okoliščine (npr. megla, spolzka cesta, ura 16.00) in dobiti povratno informacijo o tem, kako nevarne so te razmere in katere lokacije  so krizne glede na te okoliščine. S tem želim imeti možnost oceniti ter simulirati nevarnost razmer.
