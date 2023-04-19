@@ -4,6 +4,6 @@ Kot uporabnik želim imeti na mapi __pregled nad kriznimi odseki glede na statis
 
 Kot načrtovalec cest bi želel videti __krizna območja na mapi__. Če bi bilo katero območje (morda kakšno nepregledno križišče) še posebej kritično, bi lahko predlagal določene spremembe na tistem odseku (npr. sprememba prometnega režima).
 
-Kot uporabnik želim imeti možnost, da vnesem lokaciji A in B, nakar __aplikacija predlaga najbolj varno in najbolj smiselno pot glede na trenutne okoliščine in vremenske razmere__. To je nadgradnja točke 2, in sicer da ne želim sam planirati poti, ampak želim imeti možnost, da mi aplikacija predlaga najboljšo pot glede na izbrane kriterije.
+Kot uporabnik želim imeti možnost, da vnesem lokaciji A in B, nakar __aplikacija predlaga najbolj varno in smiselno pot glede na trenutne vremenske razmere in okoliščine__. To je nadgradnja točke 2, in sicer da ne želim sam planirati poti, ampak želim imeti možnost, da mi aplikacija predlaga najboljšo pot glede na izbrane kriterije.
 
 Kot uporabnik želim imeti __pregled nad trenutnimi prometnimi nesrečami__. Prav tako želim imeti možnost vnosa nesreče v aplikacijo. Želim se učinkovito izogniti trenutnim prometnim nesrečam, ki so na cesti.
