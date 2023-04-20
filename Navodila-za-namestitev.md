@@ -1,13 +1,3 @@
-__Vsebina:__
-
-- [Namestitev lokalne spletne aplikacije (2 načina)](#namestitev-lokalne-spletne-aplikacije-2-načina)
-  - [npm](#npm)
-  - [Docker](#docker)
-
-<br>
-
----
-
 # Namestitev lokalne spletne aplikacije (2 načina)
 
 ## npm
