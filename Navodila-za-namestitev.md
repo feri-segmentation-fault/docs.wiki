@@ -1,6 +1,6 @@
 # Namestitev lokalne spletne aplikacije
 
-Preveri, da so nameščena sledeča orodja: `git`, `npm`, `node`
+Potrebna ukazna orodja: `git`, `npm`, `node`
 
 <br>
 
@@ -36,3 +36,54 @@ Spletna stran je sedaj na voljo na [http://localhost:4200/](http://localhost:420
 
 
 # Namestitev z Docker
+
+Potrebna ukazna orodja: `git`, `docker`, `buildx` (docker-buildx)
+
+<br>
+
+Dockerfile in preostale datoteke za spletno aplikacijo se nahajajo na [https://github.com/feri-segmentation-fault/saferoute-webapp](https://github.com/feri-segmentation-fault/saferoute-webapp). Prenos repozitorija:
+
+```sh
+$ git clone https://github.com/feri-segmentation-fault/saferoute-webapp
+$ cd saferoute-webapp/
+```
+
+<br>
+
+Zgradimo docker image:
+
+```sh
+$ docker build -t saferoute-webapp .
+```
+
+<br>
+
+```sh
+$ docker image ls
+```
+
+Izpišemo vse docker image. Preverimo, če vidimo `saferoute-webapp`.
+
+<br>
+
+Zagon v ozadju:
+
+```sh
+$ docker run -dp 4200:3080 saferoute-webapp
+```
+
+Sedaj je spletna stran na voljo na: [http://localhost:4200/](http://localhost:4200/)
+
+<br>
+
+Za ustavljanje docker image:
+
+```sh
+$ docker stop <id>
+```
+
+ID trenutnih docker procesov dobimo z: 
+
+```sh
+$ docker ps
+```
