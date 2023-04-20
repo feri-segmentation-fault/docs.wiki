@@ -1,1 +1,1 @@
-/
+_Navodila za uporabo funkcionalnosti. WIP_
