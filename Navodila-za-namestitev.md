@@ -1,13 +1,16 @@
 __Vsebina:__
 
-- [Namestitev lokalne spletne aplikacije](#namestitev-lokalne-spletne-aplikacije)
-- [Namestitev z Docker](#namestitev-z-docker)
+- [Namestitev lokalne spletne aplikacije (2 načina)](#namestitev-lokalne-spletne-aplikacije-2-načina)
+  - [npm](#npm)
+  - [Docker](#docker)
 
 <br>
 
 ---
 
-# Namestitev lokalne spletne aplikacije
+# Namestitev lokalne spletne aplikacije (2 načina)
+
+## npm
 
 Potrebna ukazna orodja: `git`, `npm`, `node`
 
@@ -44,7 +47,7 @@ Spletna stran je sedaj na voljo na [http://localhost:4200/](http://localhost:420
 ---
 
 
-# Namestitev z Docker
+## Docker
 
 Potrebna ukazna orodja: `git`, `docker`, `buildx` (docker-buildx)
 
