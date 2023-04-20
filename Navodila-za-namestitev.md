@@ -1,3 +1,12 @@
+__Vsebina:__
+
+- [Namestitev lokalne spletne aplikacije](#namestitev-lokalne-spletne-aplikacije)
+- [Namestitev z Docker](#namestitev-z-docker)
+
+<br>
+
+---
+
 # Namestitev lokalne spletne aplikacije
 
 Potrebna ukazna orodja: `git`, `npm`, `node`
