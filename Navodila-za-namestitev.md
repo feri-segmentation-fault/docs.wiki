@@ -1,10 +1,10 @@
-## Namestitev lokalne spletne aplikacije
+# Namestitev lokalne spletne aplikacije
 
-Osnovna potrebna orodja: `git`, `npm`, `node`
+Preveri, da so nameščena sledeča orodja: `git`, `npm`, `node`
 
 <br>
 
-Koda za spletno aplikacijo se nahaja na [https://github.com/feri-segmentation-fault/saferoute-webapp](https://github.com/feri-segmentation-fault/saferoute-webapp). Prenos repozitorija:
+Datoteke za spletno aplikacijo se nahajajo na [https://github.com/feri-segmentation-fault/saferoute-webapp](https://github.com/feri-segmentation-fault/saferoute-webapp). Prenos repozitorija:
 
 ```sh
 $ git clone https://github.com/feri-segmentation-fault/saferoute-webapp
@@ -20,7 +20,7 @@ $ npm install @angular/cli
 $ npm install
 ```
 
-> Opozorilo: če vidiš napake in uporabljaš NodeJS verzijo večjo od v16, bo `$ npm audit fix --force` odpravil napake. Nato pa ponovno poskusi zgornje ukaze.
+> Opozorilo: če vidiš napake in uporabljaš NodeJS verzijo večjo od 16, bo `$ npm audit fix --force` odpravil napake. Nato pa ponovno zaženi zgornje ukaze.
 
 <br>
 
@@ -28,11 +28,11 @@ $ npm install
 $ npm start
 ```
 
-Po še zadnjem ukazu, se bo spletna stran pojavila na [http://localhost:4200/](http://localhost:4200/).
+Spletna stran je sedaj na voljo na [http://localhost:4200/](http://localhost:4200/)
 
 <br>
 
 ---
 
 
-## Namestitev z Docker
+# Namestitev z Docker
