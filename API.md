@@ -1,5 +1,109 @@
 # Accidents
 
+## Structure
+
+Accident specifies an accident that happened and it contains the necessary information of what happened. Accident can contain zero or more participants. Participant is a person that was involved with the Accident, it specifies their age and if they were harmed.
+
+_Example:_
+
+```json
+{
+    "dateTime": "2022-01-04 08:00",
+    "classification": "Z LAŽJO TELESNO POŠKODBO",
+    "roadType": "NASELJE Z ULIČNIM SISTEMOM",
+    "sectionId": "226",
+    "accidentType": "OSTALO",
+    "placeDescription": "AVTOBUSNA POSTAJA",
+    "cause": "OSTALO",
+    "trafficStatus": "TEKOČ (NORMALEN)",
+    "roadStatus": "SUHO",
+    "roadMaterial": "ASFALT",
+    "coordinatesX": 157775,
+    "coordinatesY": 549723,
+    "weatherStatus": "OBLAČNO",
+    "weatherTemp": 8,
+    "weatherRain": 0,
+    "weatherVisibility": 9,
+    "weatherSnow": 0,
+    "weatherWindSpeed": 30,
+    "participants": [
+        {
+            "age": 57,
+            "licenseAge": 2,
+            "seatBeltUse": false,
+            "resultAlcotest": 0,
+            "harm": "BREZ POŠKODBE",
+            "gender": "MOŠKI",
+            "personType": "VOZNIK AVTOBUSA",
+            "personRole": "UDELEŽENEC"
+      }
+    ]
+}
+```
+
+__Accident:__
+
+- `id` (int) - returned from the API, does not have to be sent
+- `dateTime` (str)
+  - date and time of the accident
+  - example: `2022-01-03 05:30` is sent, API returns `2022-01-04T08:00:00.000Z`
+- `classification` (str)
+  - of all the harm people, what was the worst
+  - possible types: ["S SMRTNIM IZIDOM", "Z LAŽJO TELESNO POŠKODBO", "Z MATERIALNO ŠKODO", "S HUDO TELESNO POŠKODBO"]
+- `roadType` (str)
+  - possible types: ["REGIONALNA CESTA", "TURISTIČNA CESTA", "REGIONALNA CESTA II. REDA", "REGIONALNA CESTA III. REDA", "GLAVNA CESTA II. REDA", "LOKALNA CESTA", "GLAVNA CESTA", "HITRA CESTA", "NASELJE BREZ ULIČNEGA SISTEMA", "AVTOCESTA", "NASELJE Z ULIČNIM SISTEMOM"]
+- `sectionId` (str)
+- `accidentType` (str)
+  - possible types: ["OPLAŽENJE", "OSTALO", "BOČNO TRČENJE", "PREVRNITEV VOZILA", "NALETNO TRČENJE", "ČELNO TRČENJE", "POVOŽENJE ŽIVALI", "POVOŽENJE PEŠCA", "TRČENJE V OBJEKT", "TRČENJE V STOJEČE / PARKIRANO VOZILO"]
+- `placeDescription` (str)
+  - possible types: ["AVTOBUSNA POSTAJA", "KROŽNO KRIŽIŠČE", "CESTA", "ŽELEZNIŠKI PREHOD", "NARAVOVARSTVENO OBMOČJE", "ŽELEZNIŠKO POSTAJALIŠČE", "KOLESAR. ST. ALI PLOČNIK", "PARKIRNI PROSTOR", "PREDOR", "KRIŽIŠČE", "PREHOD ZA PEŠCE"]
+- `cause` (str)
+  - possible types: ["NEPRILAGOJENA HITROST", "NEPRAVILNOSTI PEŠCA", "NEPRAVILNOSTI NA CESTI", "NEPRAVILNA STRAN / SMER VOŽNJE", "NEUSTREZNA VARNOSTNA RAZDALJA", "NEPRAVILNO PREHITEVANJE", "NEPRAVILNOSTI NA VOZILU", "NEUPOŠTEVANJE PRAVIL O PREDNOSTI", "NEPRAVILNOSTI NA TOVORU", "OSTALO", "PREMIKI Z VOZILOM"]
+- `trafficStatus` (str | null)
+  - possible types: ["REDEK", "TEKOČ (NORMALEN)", "GOST", "NORMALEN", "KOLONA VOZIL", "ZASTOJI"]
+- `roadStatus` (str)
+  - possible types: ["POLEDENELO - POSIPANO", "OSTALO", "SUHO", "BLATNO", "SNEŽENO - NEPLUŽENO", "POŠKODOVANO", "MOKRO", "UDARNE JAME", "SNEŽENO - PLUŽENO", "POLEDENELO - NEPOSIPANO", "SPOLZKO", "KOLESNICE"]
+- `roadMaterial` (str)
+  - possible types: ["HRAPAV ASFALT / BETON", "ZGLAJEN ASFALT / BETON", "ASFALT", "BETON", "TLAKOVANO VOZIŠČE", "MAKADAM", "NERAVEN ASFALT / BETON", "OSTALO"]
+- `coordinatesX` (int | null)
+  - `Geo Koordinate X in Y sta z letom 2013 v D96/TM koordinatnem sistemu, pred tem v Gauß-Krüger-jev koordinatnem sistemu`
+- `coordinatesY` (int | null)
+- `weatherStatus` (str | null)
+  - possible types: ["OBLAČNO", "DEŽEVNO", "MEGLA", "JASNO", "VETER", "TOČA", "SNEG"]
+- `weatherTemp` (float)
+  - unit: `°C`
+- `weatherRain` (float)
+  - unit: `mm`
+- `weatherVisibility` (float)
+  - unit: `km`
+- `weatherSnow` (float)
+  - unit: `cm`
+- `weatherWindSpeed` (float)
+- `participants` (list)
+  - it cannot be null, instead send an empty list `[]`
+
+__Participant:__
+
+- `personAge` (int)
+- `personGender` (str | null)
+  - possible types: ["ŽENSKI", "MOŠKI"]
+- `personHarm` (str)
+  - possible types: ["LAŽJA TELESNA POŠKODBA", "BREZ POŠKODBE-UZ", "BREZ POŠKODBE", "SMRT", "HUDA TELESNA POŠKODBA"]
+- `personType` (str)
+  - possible types: ["VOZNIK KOLESA S POMOŽNIM ELEKTRIČNIM MOTORJEM", "KOLESAR", "SKRBNIK MLADOLETNIKA", "VOZNIK MOTORNEGA KOLESA", "VOZNIK LAHKEGA ŠTIRIKOLESA", "ODGOVORNA OSEBA", "VOZNIK KOLESA Z MOTORJEM", "OSTALO", "POSAMEZNIK, S.P., KI SAMOSTOJNO OPRAVLJA DEJAVNOST IN ZAPOSLUJE DRUGE", "VOZNIK ŠTIRIKOLESA", "POTNIK", "VOZNIK TOVORNEGA VOZILA", "VOZNIK TRIKOLESA", "SAMOSTOJNI PODJETNIK", "UČITELJ VOŽNJE MED USPOSABLJANJEM KANDIDATA ZA VOZNIKA MV", "VOZNIK MOPEDA DO 25 KM/H", "VOZNIK LAHKEGA MOTORNEGA VOZILA", "VOZNIK SPECIALNEGA VOZILA", "PRAVNA OSEBA", "VOZNIK AVTOBUSA", "PEŠEC", "X-KRŠITELJ - JRM", "VOZNIK DELOVNEGA STROJA", "VOZNIK TRAKTORJA", "VOZNIK KOMBINIRANEGA VOZILA", "VOZNIK MOPEDA", "VOZNIK OSEBNEGA AVTOMOBILA"]
+- `personRole` (str)
+  - possible types: ["UDELEŽENEC", "POVZROČITELJ"]
+- `personSeatBeltUse` (bool | null)
+- `personLicenseAge` (int)
+  - how many years does the person have the drivers license
+- `resultAlcotest` (int)
+  - unit: `mg/l`
+  - `0` can also mean that it was not measured
+
+<br>
+
+---
+
 ## Get all accidents
 
 __GET__ `/accidents`
@@ -78,7 +182,60 @@ _Example:_
 
 ```json
 [
-  {
+    {
+        "id": 8,
+        "dateTime": "2022-01-04T08:00:00.000Z",
+        "sectionId": "226",
+        "coordinatesX": 157775,
+        "coordinatesY": 549723,
+        "weatherTemp": 8,
+        "weatherRain": 0,
+        "weatherVisibility": 9,
+        "weatherSnow": 0,
+        "weatherWindSpeed": 30,
+        "roadType": "NASELJE Z ULIČNIM SISTEMOM",
+        "trafficStatus": "TEKOČ (NORMALEN)",
+        "roadStatus": "SUHO",
+        "roadMaterial": "ASFALT",
+        "weatherStatus": "OBLAČNO",
+        "accidentType": "OSTALO",
+        "placeDescription": "AVTOBUSNA POSTAJA",
+        "cause": "OSTALO",
+        "classification": "Z LAŽJO TELESNO POŠKODBO",
+        "participants": [
+            {
+                "id": 11,
+                "accident_id": 8,
+                "age": 57,
+                "licenseAge": 2,
+                "seatBeltUse": false,
+                "resultAlcotest": 0,
+                "harm": "BREZ POŠKODBE",
+                "gender": "MOŠKI",
+                "personType": "VOZNIK AVTOBUSA",
+                "personRole": "UDELEŽENEC"
+            }
+        ]
+    }
+]
+```
+
+<br>
+
+---
+
+## Get accident
+
+__GET__ `/accidents/{id}`
+
+__Response:__
+
+- on success, it returns status `200` with the accident data
+
+_Example:_
+
+```json
+{
     "id": 8,
     "dateTime": "2022-01-04T08:00:00.000Z",
     "sectionId": "226",
@@ -99,72 +256,19 @@ _Example:_
     "cause": "OSTALO",
     "classification": "Z LAŽJO TELESNO POŠKODBO",
     "participants": [
-      {
-        "id": 11,
-        "accident_id": 8,
-        "age": 57,
-        "licenseAge": 2,
-        "seatBeltUse": false,
-        "resultAlcotest": 0,
-        "harm": "BREZ POŠKODBE",
-        "gender": "MOŠKI",
-        "personType": "VOZNIK AVTOBUSA",
-        "personRole": "UDELEŽENEC"
-      }
+        {
+            "id": 11,
+            "accident_id": 8,
+            "age": 57,
+            "licenseAge": 2,
+            "seatBeltUse": false,
+            "resultAlcotest": 0,
+            "harm": "BREZ POŠKODBE",
+            "gender": "MOŠKI",
+            "personType": "VOZNIK AVTOBUSA",
+            "personRole": "UDELEŽENEC"
+        }
     ]
-  }
-]
-```
-
-<br>
-
----
-
-## Get accident
-
-__GET__ `/accidents/{id}`
-
-__Response:__
-
-- on success, it returns status `200` with the accident data
-
-_Example:_
-
-```json
-{
-  "id": 8,
-  "dateTime": "2022-01-04T08:00:00.000Z",
-  "sectionId": "226",
-  "coordinatesX": 157775,
-  "coordinatesY": 549723,
-  "weatherTemp": 8,
-  "weatherRain": 0,
-  "weatherVisibility": 9,
-  "weatherSnow": 0,
-  "weatherWindSpeed": 30,
-  "roadType": "NASELJE Z ULIČNIM SISTEMOM",
-  "trafficStatus": "TEKOČ (NORMALEN)",
-  "roadStatus": "SUHO",
-  "roadMaterial": "ASFALT",
-  "weatherStatus": "OBLAČNO",
-  "accidentType": "OSTALO",
-  "placeDescription": "AVTOBUSNA POSTAJA",
-  "cause": "OSTALO",
-  "classification": "Z LAŽJO TELESNO POŠKODBO",
-  "participants": [
-    {
-      "id": 11,
-      "accident_id": 8,
-      "age": 57,
-      "licenseAge": 2,
-      "seatBeltUse": false,
-      "resultAlcotest": 0,
-      "harm": "BREZ POŠKODBE",
-      "gender": "MOŠKI",
-      "personType": "VOZNIK AVTOBUSA",
-      "personRole": "UDELEŽENEC"
-    }
-  ]
 }
 ```
 
@@ -339,8 +443,6 @@ __Response:__
 
 Occupancy specifies road section ID and how many cars have driven there each year.
 
-__Data structure:__
-
 ```json
 {
     "2011": null,
@@ -411,18 +513,18 @@ _Example:_
 
 ```json
 {
-  "2011": null,
-  "2012": 8155,
-  "2013": 8574,
-  "2014": 8460,
-  "2015": 9355,
-  "2016": 9946,
-  "2017": 10979,
-  "2018": 11566,
-  "2019": 11952,
-  "2020": 7441,
-  "2021": 10095,
-  "sectionId": 1
+    "2011": null,
+    "2012": 8155,
+    "2013": 8574,
+    "2014": 8460,
+    "2015": 9355,
+    "2016": 9946,
+    "2017": 10979,
+    "2018": 11566,
+    "2019": 11952,
+    "2020": 7441,
+    "2021": 10095,
+    "sectionId": 1
 }
 ```
 
@@ -502,18 +604,18 @@ __Request example:__
 
 ```json
 {
-  "2011": null,
-  "2012": 8155,
-  "2013": 8574,
-  "2014": 8460,
-  "2015": 9355,
-  "2016": 9946,
-  "2017": 10979,
-  "2018": 11566,
-  "2019": 11952,
-  "2020": 7441,
-  "2021": null,
-  "sectionId": 9999
+    "2011": null,
+    "2012": 8155,
+    "2013": 8574,
+    "2014": 8460,
+    "2015": 9355,
+    "2016": 9946,
+    "2017": 10979,
+    "2018": 11566,
+    "2019": 11952,
+    "2020": 7441,
+    "2021": null,
+    "sectionId": 9999
 }
 ```
 
@@ -527,18 +629,18 @@ _Example:_
 
 ```json
 {
-  "2011": null,
-  "2012": 8155,
-  "2013": 8574,
-  "2014": 8460,
-  "2015": 9355,
-  "2016": 9946,
-  "2017": 10979,
-  "2018": 11566,
-  "2019": 11952,
-  "2020": 7441,
-  "2021": null,
-  "sectionId": 9999
+    "2011": null,
+    "2012": 8155,
+    "2013": 8574,
+    "2014": 8460,
+    "2015": 9355,
+    "2016": 9946,
+    "2017": 10979,
+    "2018": 11566,
+    "2019": 11952,
+    "2020": 7441,
+    "2021": null,
+    "sectionId": 9999
 }
 ```
 
