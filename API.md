@@ -36,7 +36,7 @@ _Example:_
             "gender": "MOŠKI",
             "personType": "VOZNIK AVTOBUSA",
             "personRole": "UDELEŽENEC"
-      }
+        }
     ]
 }
 ```
@@ -84,6 +84,8 @@ __Accident:__
 
 __Participant:__
 
+- `id` (int) - returned from the API, does not have to be sent
+- `accident_id` (int) - returned from the API, does not have to be sent
 - `personAge` (int)
 - `personGender` (str | null)
   - possible types: ["ŽENSKI", "MOŠKI"]
