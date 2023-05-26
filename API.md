@@ -335,6 +335,37 @@ __Response:__
 
 # Occupancy
 
+## Structure
+
+Occupancy specifies road section ID and how many cars have driven there each year.
+
+__Data structure:__
+
+```json
+{
+    "2011": null,
+    "2012": 8155,
+    "2013": 8574,
+    "2014": 8460,
+    "2015": 9355,
+    "2016": 9946,
+    "2017": 10979.5,
+    "2018": 11566,
+    "2019": 11952,
+    "2020": 7441,
+    "2021": 10095,
+    "sectionId": 1
+}
+```
+
+`sectionID` is the only mandatory value, that has to be set and a valid number.
+
+Data is stored for years 2021 through 2011. All years are optional. They can either be integer, decimal or `null`.
+
+<br>
+
+---
+
 ## Get all occupancies
 
 __GET__ `/occupancy`
