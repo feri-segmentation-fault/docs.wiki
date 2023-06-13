@@ -1,1 +1,0 @@
-Our API also provides some statistics that are based on the data in our database.
