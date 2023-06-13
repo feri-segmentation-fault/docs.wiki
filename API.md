@@ -680,7 +680,8 @@ The first statiscic that we provide is the temperature at which the accidents oc
 __Response:__
 
 ```json
-{"(-25, -20]":6,
+{
+"(-25, -20]":6,
 "(-20, -15]":23,
 "(-15, -10]":280,
 "(-10, -5]":104,
@@ -692,7 +693,65 @@ __Response:__
 "(20, 25]":3194,
 "(25, 30]":1755,
 "(30, 35]":386,
-"(35, 40]":5}
+"(35, 40]":5
+}
 ```
 Each interval contains five temperature states, for example the interval (0, 5] means from 0 (exclusive) to 5 (inclusive) degrees.
 
+## Weather Status (weather-stats/status)
+
+This statistic represents the amount of accidents that occured on a specific weather status.
+
+__Response:__
+
+```json
+{
+"OBLAČNO":6984,
+"DEŽEVNO":1835,
+"MEGLA":146,"JASNO":12562,
+"VETER":11,
+"TOČA":2,
+"SNEG":384
+}
+```
+## Traffic Status
+
+## Accident Type
+
+## Cause
+
+## Classification
+
+## Road Type
+
+## Roas Material
+
+## Road status
+
+## Place description
+
+## Harm
+
+## Alcohol intoxication
+
+## Gender
+
+## Accidents Per Year
+
+## Speed of the delivery
+
+As we have over 22.000 accidents in our database, it would be impossible to make the retrival of some of the stats fast, for example accidents per year. If we wanted to do the retrival on the spot, we would have to look at every accident and perform a calculation to determine when the accident occured. To solve this issue, we have created new tables in our database as well as scripts, which fill the tables up. Those scripts are saved if we ever need them again. For example, we have an accidentsPerYear table, which contains the data for each year. The __/common-stats/accidents-per-year__ route then only has to look at that table, which makes the retrival almost instant. We can therefore achieve an almost instant display of all the statisctics on our __statistics__ page.
+
+# Real-time accidents
+
+Our API also supports the insertion of accidents in real time via web sockets. A user can select a location on the map and add a new accident, which is then visible to everyone without having to refresh the page. We have two web sockets that do the work:
+
+## Listen
+
+This socket allows the client to listen for new accidents. As soon as a client goes on the real time accidents page, they connect to this socket and subscribe to receive any updates (new accidents, posted by other users)
+
+## Post New
+
+This socket allows the user to post a new accident, which gets stored to the database as well as is emmited to all clients, listening on the __listen__ socket.
+
+When the user goes on the real-time accidents page, they get all the accidents that have happened in the previous 24 hours. They also see any new accidents, should they be posted by any other user.
