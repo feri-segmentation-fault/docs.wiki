@@ -669,3 +669,17 @@ __Response:__
 ```json
 { "message": "ID not found" }
 ```
+
+# Statistics
+Our API also provides endpoints for some statistics. It is all based on the data that we have in our database.
+
+## Temperature (/weather-stats/temperature)
+
+The first statiscic that we provide is the temperature at which the accidents occured by intervals.
+
+__Response:__
+
+```json
+{"(-25, -20]":6,"(-20, -15]":23,"(-15, -10]":280,"(-10, -5]":104,"(-5, 0]":1957,"(0, 5]":2879,"(5, 10]":3794,"(10, 15]":3662,"(15, 20]":4228,"(20, 25]":3194,"(25, 30]":1755,"(30, 35]":386,"(35, 40]":5}
+```
+
