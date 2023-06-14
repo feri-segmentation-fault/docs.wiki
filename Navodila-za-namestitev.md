@@ -1,3 +1,17 @@
+# Dostopanje prek spleta
+
+Ker je naša rešitev spletna, ni potrebe, da se jo nalaga. Na voljo je na [povezavi](http://20.86.100.220:3080/#/). Če želite projekt namestiti lokalno, pa so spodaj navodila tudi za to.
+
+# Prijava v sistem
+
+Naša aplikacija sicer brez prijave omogoča vse, razen spreminjanja naših podatkov ali vnašanja prometnih nesreč. Če želite vnesti prometno nesrečo, se morate prijaviti. To naredite tako, da:
+
+- kliknete ikono za meni v levem zgornjem kotu
+- kliknete na register opcijo
+- vnesete svoje podatke
+- spet kliknite ikono za meni in izberite login 
+- vnesite svoje podatke in boste prijavljeni v sistem
+
 # Namestitev lokalne spletne aplikacije (2 načina)
 
 ## npm
