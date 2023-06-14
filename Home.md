@@ -34,3 +34,5 @@ Naša rešitev bo spletna aplikacija. Najprej bomo pridobili podatke in jih vnes
 2 in 3) Zemljevid - API bo posredoval podatke vmesniku, uporabili pa bomo knjižnico leaflet.js za prikaz nesreč na karti
 4) Izračun poti - uporabili bomo knjižnico leaflet-routing-machine
 5) Trenutne nesreče - to bomo implementirali s pomočjo spletnih vtičev. Prikaz teh nesreč na zemljevidu pa bomo spet naredili z leaflet.js knjižnico.
+
+## 3) Funkcionalne zahteve projekta
