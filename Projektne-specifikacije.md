@@ -6,15 +6,15 @@ Dobrodošli na našem wiki repozitoriju. Na tej strani lahko vidite projektne sp
 
 ### 1.1) Namen projekta
 
-Namen projekta je predstaviti podatke prometnih nesreč v Mariboru na več načinov ter uporabnikom omogočiti, da lahko na naši strani gledajo aktualne prometne nesreče ter se jim izogibajo. Prometne nesreče želimo predstaviti v obliki statistike (grafi) in v obliki zemljevida.
+Glavni namen našega projekta je omogočiti uporabnikom, da pridobijo vpogled v podatke o prometnih nesrečah v Mariboru na različne načine ter izkoristijo te informacije za izogibanje nevarnim območjem in aktualnim nesrečam. Da uporabniki boljše razumejo in si lažje vizualizirajo podatke o prometnih nesrečah, jih bomo statistično predstaviti, s pomočjo grafov in geografsko predstaviti na zemljevidu.
 
-### 1.2) Pričakovani uporabniki
+### 1.2) Ciljni uporabniki
 
-Naša rešitev bo najbolj uporabna za ljudi, ki so vsak dan na cesti in se želijo izogibati kriznim odsekom in trenutnim nesrečam. Prav tako bo uporabna za ljudi, ki načtrujejo ceste, saj bodo videli, kateri odseki potrebujejo spremembe. Kot zanimivosti pa lahko ti podatki služijo vsem uporabnikom, ne glede na to, kako pogosto so na cesti.
+Naša rešitev bo najbolj uporabna za ljudi, ki so vsak dan na cesti in se želijo izogniti kriznim odsekom in trenutnim nesrečam. Prav tako bo uporabna za ljudi, ki načrtujejo infrastrukturo cest, saj si bodo lahko ogladali, na katerih odsekih se pojavi največje število nesreč glede na število avtov, ki ta odsek prečka, nato lahko odsek po potrebi spremenijo. Kot zanimivosti pa lahko pridobljeni podatki o nesrečah in odsekih služijo vsem uporabnikom, ne glede na to, kako pogosto so na cesti.
 
 ### 1.3) Pričakovana uporaba
 
-Predstavljenih imamo pet primerov uporabe naše aplikacije.
+> Predstavljenih imamo pet primerov uporabe naše aplikacije.
 
 1) Kot uporabnik želim imeti pregled nad statistiko o prometnih nesrečah, ki so se v preteklosti dogajale na izbrani lokaciji. Podatki naj bodo predstavljeni v obliki grafov. To vključuje statistiko o tem, kdo povzroča največ nesreč, kakšni so rezultati teh nesreč (samo materialna škoda, poškodbe, smrtne žrtve) in kakšne so okoliščine prometnih nesreč. S temi podatki bi lahko povečali nivo pazljivosti na cesti ob podobnih situacijah, kot takrat, ko so se zgodile nesreče.
 
