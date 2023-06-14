@@ -6,7 +6,7 @@ Dobrodošli na našem wiki repozitoriju. Na tej strani lahko vidite projektne sp
 
 ### 1.1) Namen projekta
 
-Glavni namen našega projekta je omogočiti uporabnikom, da pridobijo vpogled v podatke o prometnih nesrečah v Mariboru na različne načine ter izkoristijo te informacije za izogibanje nevarnim območjem in aktualnim nesrečam. Da uporabniki boljše razumejo in si lažje vizualizirajo podatke o prometnih nesrečah, jih bomo statistično predstaviti, s pomočjo grafov in geografsko predstaviti na zemljevidu.
+Glavni namen našega projekta je omogočiti uporabnikom, da pridobijo vpogled v podatke o prometnih nesrečah v Mariboru na različne načine ter izkoristijo te informacije za izogibanje nevarnim območjem in aktualnim nesrečam. Želimo, da uporabniki bolje razumejo in si lažje vizualizirajo podatke o prometnih nesrečah, zato jih bomo predstavili s pomočjo statističnih grafov in geografsko prikazali na zemljevidu.
 
 ### 1.2) Ciljni uporabniki
 
@@ -14,7 +14,7 @@ Naša rešitev bo najbolj uporabna za ljudi, ki so vsak dan na cesti in se želi
 
 ### 1.3) Pričakovana uporaba
 
-> Predstavljenih imamo pet primerov uporabe naše aplikacije.
+Predstavljenih imamo pet primerov uporabe naše aplikacije.
 
 1) Kot uporabnik želim imeti pregled nad statistiko o prometnih nesrečah, ki so se v preteklosti dogajale na izbrani lokaciji. Podatki naj bodo predstavljeni v obliki grafov. To vključuje statistiko o tem, kdo povzroča največ nesreč, kakšni so rezultati teh nesreč (samo materialna škoda, poškodbe, smrtne žrtve) in kakšne so okoliščine prometnih nesreč. S temi podatki bi lahko povečali nivo pazljivosti na cesti ob podobnih situacijah, kot takrat, ko so se zgodile nesreče.
 
