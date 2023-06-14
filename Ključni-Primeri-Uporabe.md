@@ -1,4 +1,4 @@
-### 1) Pridobitev prikaza zgodovine prometnih nesreč v Mariboru
+## Pridobitev prikaza zgodovine prometnih nesreč v Mariboru
 Koraki izvedbe:
 1. V navigacijskem meniju izberi možnost "Historic Accidents".
 2. Počakaj, da se nesreče naložijo na zemljevid (v času nalaganja je na zemljevidu zapis "Loading Accidents").
@@ -10,7 +10,7 @@ Rezultat: Uporabnik dobi na zemljevidu prikaz preteklih prometnih nesreč v Mari
 
 ---
 
-### 2) Pridobitev prikaza aktualnih prometnih nesreč v Mariboru
+## Pridobitev prikaza aktualnih prometnih nesreč v Mariboru
 Koraki izvedbe:
 1. V navigacijskem meniju izberi možnost "Latest Accidents".
 2. Počakaj, da se nesreče naložijo na zemljevid.
@@ -20,7 +20,7 @@ Rezultat: Uporabnik dobi na zemljevidu prikaz aktualnih prometnih nesreč v Mari
 
 ---
 
-### 3) Prijava nove prometne nesreče
+## Prijava nove prometne nesreče
 Koraki izvedbe:
 1. V navigacijskem meniju izberi možnost "Latest Accidents".
 2. Označi lokacijo nesreče, z levim klikom na zemljevid ali vpiši koordinate nesreče pod poljem "description" v formi "Report an accident".
@@ -32,7 +32,7 @@ Rezultat: Uporabnik objavi novo prometno nesrečo in ta se prikaže na zemljevid
 
 ---
 
-### 4) Izbira poti za avto
+## Izbira poti za avto
 Koraki izvedbe:
 1. V navigacijskem meniju izberi možnost "Route Planner".
 2. Pomakni se na konec strani, kjer se nahaja zemljevid.
@@ -44,7 +44,7 @@ Rezultat: Na zemljevidu se med ikonama "FROM" in "TO" izriše pot za avto, navod
 
 ---
 
-### 5) Ogled statistike za podatke o prometnih nesreče/nevarne odseke
+## Ogled statistike za podatke o prometnih nesreče/nevarne odseke
 Koraki izvedbe:
 1. V navigacijskem meniju izberi možnost "Statistics".
 2. Pomakni se na konec strani, kjer se nahajajo grafi.
