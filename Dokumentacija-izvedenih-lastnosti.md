@@ -81,6 +81,21 @@ Na spletnem vmesniku pa smo naredili grafe, ki prikazujejo te podatke. To smo na
 
 ## 4) Realnočasovni prikaz nesreč
 
-Realnočsovni prikaz prometnih nesreč smo omogočili s spletnimi vtiči.
+### Prikaz
+
+Na spletnem vmesniku imamo vmesnik, kjer lahko uporabnik objavi nesrečo. Pri tem mora podati tip nesreče, nek opis in pa kraj, ki ga izbere na zemljevidu. V podatkovno bazo poleg tega shranjujemo še čas in prikazujemo le relevantne nesreče (nesreče, ki so bile objavljene 24 ur nazaj ali manj). Uporabnik pa tudi vidi čas nesreče.
+
+![image](https://github.com/feri-segmentation-fault/docs/assets/112256554/2aa4c687-f92c-4c13-ab15-d6d8a2880926)
+
+### Vtiči
+
+Realnočasovne nesreče imamo v podatkovni bazi ločene od nesreč, ki smo jih dobili za preteklost. Za implementacijo smo uporabili spletne vtiče:
+
+* listen - ta vtič nam omogoči, da se nov odjemalec poveže na in se s tem na nek način naroči na to, da bo prejemal realnočasovne novice v primeru nesreč. Njegov id shranimo v polje vseh id-jev odjemalcev.
+
+* post-new - ko odjemalec pošlje nesrečo preko tega vtiča, moramo preko vtiča new-accident obvestimo vse ostale odjemalce.
+
+* new-accident - vtič, ki ga sprejemamo na spletnem vmesniku in prenaša podatke o nesreči. To nesrečo nato prikažemo skupaj z ostalimi nesrečami.
+
 
 ## 5) Planiranje poti
