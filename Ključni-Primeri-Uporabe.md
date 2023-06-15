@@ -7,6 +7,7 @@ Koraki izvedbe:
 5. Prikazane nesreče filtriraj z izbiro opcij v zgornjem desnem kotu zemljevida.
 
 Rezultat: Uporabnik dobi na zemljevidu prikaz preteklih prometnih nesreč v Mariboru.
+![historic_accdents](https://github.com/feri-segmentation-fault/docs/assets/99204980/c725c3df-11b8-4622-a8a3-507b00f0f80f)
 
 ---
 
