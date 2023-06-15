@@ -23,6 +23,22 @@ Nesreče smo na zemljevid dodali v obliki marker cluster groups s pomočjo knji�
 
 Prikazu nesreč smo dodali možnost filtriranja po letu, vremenu in tipu nesreče. Uporabniku omogočamo vse tri naštete vrste filtriranje, z namenom, da na zemljevidu prikaže le njemu zeželjene oz. specifične nesreče.
 
+```js
+export function FilterByAccidentType(accidents: Accident[], accidentType: string[]): Accident[] {
+  if (accidentType.length === 0) {
+    return accidents;
+  }
+  return accidents.filter(accident => accidentType.includes(accident.accidentType));
+}
+
+export function FilterByWeatherCondition(accidents: Accident[], weatherStatus: string[]): Accident[] {
+  if (weatherStatus.length === 0) {
+    return accidents;
+  }
+  return accidents.filter(accident => weatherStatus.includes(accident.weatherStatus));
+}
+```
+
 ## 3) Statistika in grafi
 
 Za potrebe statistike smo na spletni storitvi dodali poti, ki vračajo statistične podatke. Ti so naslednji:
