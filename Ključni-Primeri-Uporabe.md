@@ -46,7 +46,7 @@ Koraki izvedbe:
 4. Klikni na vnosno polje "FROM", nato klikni točko na zemljevidu, kjer bi rad začel svojo pot (ob kliku se na zemljevidu pojavi ikona).
 5. Klikni na vnosno polje "TO", nato klikni točko na zemljevidu, kjer bi rad končal svojo pot (ob kliku se na zemljevidu pojavi ikona).
 
-Rezultat: Na zemljevidu se med ikonama "FROM" in "TO" izriše pot za avto, navodila za pot se pokažejo desno na zemljevidu, na njih je pričakovan čas poti, dolžina poti in imena cest/ulic.
+Rezultat: Na zemljevidu se med ikonama "FROM" in "TO" izriše pot za avto, navodila za pot se pokažejo desno na zemljevidu, na njih je pričakovan čas poti, dolžina poti in imena cest/ulic. Na zemljevidu so kot ikone prikazane tudi aktualne nesreče.
 
 ![route_planner](https://github.com/feri-segmentation-fault/docs/assets/99204980/cf4cd5c9-0a37-41ab-914d-e56f1f2f6f64)
 
