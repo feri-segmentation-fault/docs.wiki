@@ -12,3 +12,59 @@ Za implementacijo smo uporabili **bcrypt** in **JWT žetone**.
 Ko se uporabnik registrira, njegovo geslo zašifriramo shranimo v podatkovno bazo. Ko se prijavi, pravilnost prijave preverimo s funkcijo **bcrypt.compare**. Tako dosežemo, da so gesla zašifrirana.
 
 Ko se uporabnik prijavi, se ustvari JWT žeton. Ta se pošlje nazaj odjemalcu preko cookies in ob vsaki nadaljni akciji uporabnika se uporabi njegov JWT žeton. V ta žeton pa shranimo udi podatek o tem, ali je uporabnik administrator. Če ni, potem mu ne dovolimo, da izvaja akcije, ki spreminjajo naše podatke (POST/UPDATE/DELETE).
+
+## 2) Prikaz nesreč na zemljevidu
+
+## 3) Statistika in grafi
+
+Za potrebe statistike smo na spletni storitvi dodali poti, ki vračajo statistične podatke. Ti so naslednji:
+
+### /weather-stats/temperature
+
+Statistika nam pove, kakšne so bile temperature ob prometnih nesrečah. Ker je nesreč v bazi več kot 22.000, ne moremo delati teh kalkulacij vsakič, ko uporabnik želi imeti graf. Zato smo naredili še eno tabelo v bazi in te kalkulacije naredili samo enkrat. S tem smo dosegli, da se informacije na spletni vmesnik prenesejo zelo hitro.
+
+### common-stats/accidents-per-year
+
+Statistika nam pove, koliko nesreč se zgodi letno. Podobno kot za temperaturo smo tudi tu naredili novo tabelo, iz katere potem samo dobimo informacije in jih pošljemo našemu spletnemu vmesniku.
+
+### /common-stats/alcohol
+
+Statistika nam pove, koliko povzročiteljev prometnih nesreč je bilo pod vplivom alkohola. Implementirana je s pomočjo COUNT stavka v SQL (presštejemo vse, ki so povzročitelji in so bili pod vplivom ter tiste, ki niso bili pod vplivom).
+
+### /common-stats/gender
+
+Statistika nam pove, koliko nesreč povzroči posamezen spol. Implementirana je s pomočjo COUNT, na podoben način kot statistika za voznike pod vplivom alkohola.
+
+### statGenerator
+
+Pri naslednjih statistikah je postopek pridobivanja podatkov enak. To so podatki, ki jih imamo v bazi shranjene kot tuje ključe, ki referencirajo tabelo, kjer so vse možne vredonsti za to polje. Postopek je torej prešteti koliko podatkov je v bazi za vsako izmed možnih vrednosti. Napisali smo generično funkcijo statGenerator, ki kot argumente prejme ime tabele, ki ima vse možne vrednosti, ime tabele, v kateri so podatki in polje, za katerega želimo dobiti podatke. Funkcija ustvari prazen objekt, gre skozi vse možne vrednosti, za vsako izvede COUNT in s podatki sproti napolni objekt.
+
+```js
+const statGenerator = (tableName, from, property, req, res) => {
+  let final = {}
+  let done = 0
+  try {
+    conn.query(`SELECT * FROM ${tableName}`, (err, response) => {
+      response.forEach(stat => {
+        conn.query(`SELECT COUNT(*) AS count FROM ${from} WHERE ${property}=?`, [stat.id], (err, countRes) => {
+          final[`${stat.name}`] = countRes[0].count
+          done++
+          if (done === response.length) {
+            return res.json(final)
+          }
+        })
+      })
+    })
+  } catch (err) {
+    console.log(err)
+  }
+}
+```
+Statistike, ki jih dobimo na tak način, so:
+
+* /weather-stats/status - dobimo, koliko nesreč se je zgodilo v posameznem stanju (OBLAČNO, JASNO...)
+* /common-stats/traffic-status
+* /common-stats/
+ * /common-stats/
+ * /common-stats/
+ * /common-stats/
