@@ -19,7 +19,7 @@ Implementirali smo zemljevid, ki prikazuje podatke o prometnih nesrečah na upor
 
 Za implementacijo zemljevida smo uporabili knjižnico [Leaflet](https://leafletjs.com/). Vsakič, ko naložimo stran uporabniškega vmesnika na kateri je tudi zemljevid, se ta inicalizira. Prvotno nastavimo sredino pogleda na Maribor in dodamo "tileLayer", ki zagotavlja ozdaje zemljevida. Zemljevidu smo implementirali tudi dodatne funkcionalnosti, te so celozaslonski način, prikaz koordinat miške nad zemljevidom (latitude in longitude) ter "titeLayers" za hibridni, satelitski in GoogleMaps način prikaza ozadja.
 
-Nesreče smo na zemljevid dodali v obliki marker cluster groups s pomočjo knjižnice ["Leaflet.markercluster"](https://github.com/Leaflet/Leaflet.markercluster) in kot posamezne markerje, ki se razlikujejo glede na tip prometne nesreče. Uporabniku se ob levem kliku na "marker cluser group" na zemljevidu prikaže več nesreč v njegovem območju, ob levem kliku na marker se prikaže pojavno okno (popup) z dodatnimi informacijami o posamezni nesreči.
+Nesreče smo na zemljevid dodali v obliki marker cluster groups s pomočjo knjižnice "[Leaflet.markercluster]"(https://github.com/Leaflet/Leaflet.markercluster) in kot posamezne markerje, ki se razlikujejo glede na tip prometne nesreče. Uporabniku se ob levem kliku na "marker cluser group" na zemljevidu prikaže več nesreč v njegovem območju, ob levem kliku na marker se prikaže pojavno okno (popup) z dodatnimi informacijami o posamezni nesreči.
 
 Prikazu nesreč smo dodali možnost filtriranja po letu, vremenu in tipu nesreče. Uporabniku omogočamo vse tri naštete vrste filtriranje, z namenom, da na zemljevidu prikaže le njemu zeželjene oz. specifične nesreče.
 
@@ -123,6 +123,6 @@ Realnočasovne nesreče imamo v podatkovni bazi ločene od nesreč, ki smo jih d
 
 Implementirali smo funkcionalnost planiranja poti, ki uporablja zemljevid, na katerem so prikazane tudi aktualne prometne nesreče v Mariboru. Uporabniki lahko pregledajo optimalno pot in vidijo, ali so na poti zabeležene prometne nesreče. V takem primeru lahko pričakujejo zastoje in se odločijo za alternativno pot.
 
-Uporabniku smo omogočili izbiro poti, tako da smo zemljevidu dodali novo funkcinalnost, ki zečetne in končne točko poti s levima klikoma na zemljevid. Za prikaz poti smo uporabili knjižnico ["leaflet routing machine"](https://github.com/perliedman/leaflet-routing-machine), ta uporabniku izriše pot od začetne do konče točke ter zagotovi navodila za potovanje, med temi sta tudi čas in dolžina poti.
+Uporabniku smo omogočili izbiro poti, tako da smo zemljevidu dodali novo funkcinalnost, ki zečetne in končne točko poti s levima klikoma na zemljevid. Za prikaz poti smo uporabili knjižnico "[leaflet routing machine]"(https://github.com/perliedman/leaflet-routing-machine), ta uporabniku izriše pot od začetne do konče točke ter zagotovi navodila za potovanje, med temi sta tudi čas in dolžina poti.
 
 ![route_example](https://github.com/feri-segmentation-fault/docs/assets/99204980/7a6fb2c1-7750-44cb-ba63-2db15d607766)
