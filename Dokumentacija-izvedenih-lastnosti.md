@@ -62,16 +62,13 @@ const statGenerator = (tableName, from, property, req, res) => {
 ```
 Statistike, ki jih dobimo na tak način, so:
 
-* /weather-stats/status
-* /common-stats/traffic-status
-* /common-stats/accident-type
-* /common-stats/cause
-* /common-stats/harm
-* /common-stats/classification
-* /common-stats/road-type
-* /common-stats/road-status
-* /common-stats/road-material
-* /common-stats/place-description
+* /weather-stats/status (OBLAČNO, JASNO...)
+* /common-stats/traffic-status (GOST, REDEK...)
+* /common-stats/cause (NEPRILAGOJENA HITROST, NEPRAVILNO PREHITEVANJE...)
+* /common-stats/harm (BREZ POŠKODB, LAŽJA POŠKODBA...)
+* /common-stats/classification (Z MATERIALNO ŠKODO, S HUDO TELESNO POŠKODBO...)
+* /common-stats/road-type (AVTOCESTA, HITRA CESTA...)
+* /common-stats/road-status (SUHO, MOKRO...)
 
 Na spletnem vmesniku pa smo naredili grafe, ki prikazujejo te podatke. To smo naredili s pomočjo knjižnice **chart.js**. Naredili smo generično chart komponento, ki mora prejeti le ime povezave na spletno storitev in tip grafa, nato pa zgenerira graf. Imamo tri tipe grafov - stolpični, črtni in tortni. Grafe lahko filtriramo glede na ime in tip grafa.
 
