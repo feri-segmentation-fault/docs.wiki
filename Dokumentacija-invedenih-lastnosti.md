@@ -23,7 +23,7 @@ Za potrebe statistike smo na spletni storitvi dodali poti, ki vračajo statisti�
 
 Statistika nam pove, kakšne so bile temperature ob prometnih nesrečah. Ker je nesreč v bazi več kot 22.000, ne moremo delati teh kalkulacij vsakič, ko uporabnik želi imeti graf. Zato smo naredili še eno tabelo v bazi in te kalkulacije naredili samo enkrat. S tem smo dosegli, da se informacije na spletni vmesnik prenesejo zelo hitro.
 
-### common-stats/accidents-per-year
+### common-stats/per-year
 
 Statistika nam pove, koliko nesreč se zgodi letno. Podobno kot za temperaturo smo tudi tu naredili novo tabelo, iz katere potem samo dobimo informacije in jih pošljemo našemu spletnemu vmesniku.
 
@@ -64,7 +64,17 @@ Statistike, ki jih dobimo na tak način, so:
 
 * /weather-stats/status - dobimo, koliko nesreč se je zgodilo v posameznem stanju (OBLAČNO, JASNO...)
 * /common-stats/traffic-status
-* /common-stats/
- * /common-stats/
- * /common-stats/
- * /common-stats/
+* /common-stats/accident-type
+* /common-stats/cause
+* /common-stats/harm
+* /common-stats/classification
+* /common-stats/road-type
+* /common-stats/road-status
+* /common-stats/road-material
+* /common-stats/place-description
+
+Na spletnem vmesniku pa smo naredili grafe, ki prikazujejo te podatke
+
+## 4) Realnočasovni prikaz nesreč
+
+## 5) Planiranje poti
