@@ -7,6 +7,7 @@ Koraki izvedbe:
 5. Prikazane nesreče filtriraj z izbiro opcij v zgornjem desnem kotu zemljevida.
 
 Rezultat: Uporabnik dobi na zemljevidu prikaz preteklih prometnih nesreč v Mariboru.
+
 ![historic_accdents](https://github.com/feri-segmentation-fault/docs/assets/99204980/c725c3df-11b8-4622-a8a3-507b00f0f80f)
 
 ---
@@ -18,6 +19,8 @@ Koraki izvedbe:
 3. Na zemljevidu klikni na ikono, da si ogledaš podrobne podatke o nesreči.
 
 Rezultat: Uporabnik dobi na zemljevidu prikaz aktualnih prometnih nesreč v Mariboru.
+
+![latest_accidents](https://github.com/feri-segmentation-fault/docs/assets/99204980/f8c79bd9-bd0b-45b2-a6fc-cd782208019f)
 
 ---
 
@@ -31,6 +34,8 @@ Koraki izvedbe:
 
 Rezultat: Uporabnik objavi novo prometno nesrečo in ta se prikaže na zemljevidu v obliki ikone, s klikom na ikono se pokažejo podatki o času objave nesreče, tipu nesreče, opisu nesreče in uporabniško ime uporabnika, ki je nesrečo prijavil.
 
+![report_accident](https://github.com/feri-segmentation-fault/docs/assets/99204980/cfbdfa3f-3f4f-4379-bcf1-0f91decb6cdc)
+
 ---
 
 ## Izbira poti za avto
@@ -43,6 +48,8 @@ Koraki izvedbe:
 
 Rezultat: Na zemljevidu se med ikonama "FROM" in "TO" izriše pot za avto, navodila za pot se pokažejo desno na zemljevidu, na njih je pričakovan čas poti, dolžina poti in imena cest/ulic.
 
+![route_planner](https://github.com/feri-segmentation-fault/docs/assets/99204980/cf4cd5c9-0a37-41ab-914d-e56f1f2f6f64)
+
 ---
 
 ## Ogled statistike za podatke o prometnih nesreče/nevarne odseke
@@ -53,3 +60,5 @@ Koraki izvedbe:
 4. Če želiš videti določen graf po naslovu, klikni na vnosno polje "Search by title...", ki se nahaja nad gumbi, in vpiši naslov iskanega grafa.
 
 Rezultat: Prikaz grafov, ki imajo razne statistike o prometnih nesrečah/nevarnih odsekih, prikaz grafov je filtriran glede na uporabikove potrebe (izbira naslova ali gumba)
+
+![statistics](https://github.com/feri-segmentation-fault/docs/assets/99204980/105606c8-d7ff-4d6f-b4b1-c397e683812d)
