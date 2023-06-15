@@ -62,7 +62,7 @@ const statGenerator = (tableName, from, property, req, res) => {
 ```
 Statistike, ki jih dobimo na tak način, so:
 
-* /weather-stats/status - dobimo, koliko nesreč se je zgodilo v posameznem stanju (OBLAČNO, JASNO...)
+* /weather-stats/status
 * /common-stats/traffic-status
 * /common-stats/accident-type
 * /common-stats/cause
@@ -73,8 +73,14 @@ Statistike, ki jih dobimo na tak način, so:
 * /common-stats/road-material
 * /common-stats/place-description
 
-Na spletnem vmesniku pa smo naredili grafe, ki prikazujejo te podatke
+Na spletnem vmesniku pa smo naredili grafe, ki prikazujejo te podatke. To smo naredili s pomočjo knjižnice **chart.js**. Naredili smo generično chart komponento, ki mora prejeti le ime povezave na spletno storitev in tip grafa, nato pa zgenerira graf. Imamo tri tipe grafov - stolpični, črtni in tortni. Grafe lahko filtriramo glede na ime in tip grafa.
+
+![image](https://github.com/feri-segmentation-fault/docs/assets/112256554/a5a53621-0f01-4399-abcd-352963ddb3d0)
+![image](https://github.com/feri-segmentation-fault/docs/assets/112256554/c213b502-6f8c-4bcc-b43a-c5ee99efe4f1)
+
 
 ## 4) Realnočasovni prikaz nesreč
+
+Realnočsovni prikaz prometnih nesreč smo omogočili s spletnimi vtiči.
 
 ## 5) Planiranje poti
