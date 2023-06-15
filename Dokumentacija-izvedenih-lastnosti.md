@@ -15,6 +15,14 @@ Ko se uporabnik prijavi, se ustvari JWT žeton. Ta se pošlje nazaj odjemalcu pr
 
 ## 2) Prikaz nesreč na zemljevidu
 
+Implementirali smo zemljevid, ki prikazuje podatke o prometnih nesrečah na uporabniškem vmesniku, s ciljem vizualnega prikaza prometnih nesreč v Mariboru. Uporabniki lahko na zemljevidu vidijo, katera območja v Mariboru so bolj izpostavljena prometnim nesrečam.
+
+Za implementacijo zemljevida smo uporabili knjižnico [Leaflet](https://leafletjs.com/). Vsakič, ko naložimo stran uporabniškega vmesnika na kateri je tudi zemljevid, se ta inicalizira. Prvotno nastavimo sredino pogleda na Maribor in dodamo "tileLayer", ki zagotavlja ozdaje zemljevida. Zemljevidu smo implementirali tudi dodatne funkcionalnosti, te so celozaslonski način, prikaz koordinat miške nad zemljevidom (latitude in longitude) ter "titeLayers" za hibridni, satelitski in GoogleMaps način prikaza ozadja.
+
+Nesreče smo na zemljevid dodali v obliki marker cluster groups s pomočjo knjižnice ["Leaflet.markercluster"](https://github.com/Leaflet/Leaflet.markercluster) in kot posamezne markerje, ki se razlikujejo glede na tip prometne nesreče. Uporabniku se ob levem kliku na "marker cluser group" na zemljevidu prikaže več nesreč v njegovem območju, ob levem kliku na marker se prikaže pojavno okno (popup) z dodatnimi informacijami o posamezni nesreči.
+
+Prikazu nesreč smo dodali možnost filtriranja po letu, vremenu in tipu nesreče. Uporabniku omogočamo vse tri naštete vrste filtriranje, z namenom, da na zemljevidu prikaže le njemu zeželjene oz. specifične nesreče.
+
 ## 3) Statistika in grafi
 
 Za potrebe statistike smo na spletni storitvi dodali poti, ki vračajo statistične podatke. Ti so naslednji:
@@ -23,7 +31,7 @@ Za potrebe statistike smo na spletni storitvi dodali poti, ki vračajo statisti�
 
 Statistika nam pove, kakšne so bile temperature ob prometnih nesrečah. Ker je nesreč v bazi več kot 22.000, ne moremo delati teh kalkulacij vsakič, ko uporabnik želi imeti graf. Zato smo naredili še eno tabelo v bazi in te kalkulacije naredili samo enkrat. S tem smo dosegli, da se informacije na spletni vmesnik prenesejo zelo hitro.
 
-### common-stats/per-year
+### /common-stats/per-year
 
 Statistika nam pove, koliko nesreč se zgodi letno. Podobno kot za temperaturo smo tudi tu naredili novo tabelo, iz katere potem samo dobimo informacije in jih pošljemo našemu spletnemu vmesniku.
 
