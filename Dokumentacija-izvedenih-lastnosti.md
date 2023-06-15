@@ -120,3 +120,9 @@ Realnočasovne nesreče imamo v podatkovni bazi ločene od nesreč, ki smo jih d
 
 
 ## 5) Planiranje poti
+
+Implementirali smo funkcionalnost planiranja poti, ki uporablja zemljevid, na katerem so prikazane tudi aktualne prometne nesreče v Mariboru. Uporabniki lahko pregledajo optimalno pot in vidijo, ali so na poti zabeležene prometne nesreče. V takem primeru lahko pričakujejo zastoje in se odločijo za alternativno pot.
+
+Uporabniku smo omogočili izbiro poti, tako da smo zemljevidu dodali novo funkcinalnost, ki zečetne in končne točko poti s levima klikoma na zemljevid. Za prikaz poti smo uporabili knjižnico ["leaflet routing machine"](https://github.com/perliedman/leaflet-routing-machine), ta uporabniku izriše pot od začetne do konče točke ter zagotovi navodila za potovanje, med temi sta tudi čas in dolžina poti.
+
+![route_example](https://github.com/feri-segmentation-fault/docs/assets/99204980/7a6fb2c1-7750-44cb-ba63-2db15d607766)
