@@ -100,7 +100,7 @@ Na spletnem vmesniku pa smo naredili grafe, ki prikazujejo te podatke. To smo na
 ![image](https://github.com/feri-segmentation-fault/docs/assets/112256554/c213b502-6f8c-4bcc-b43a-c5ee99efe4f1)
 
 
-## 4) Realnočasovni prikaz nesreč
+## 4) Realnočasovni prikaz nesreč (DT-108, DT-109, DT-113)
 
 ### Prikaz
 
@@ -119,7 +119,7 @@ Realnočasovne nesreče imamo v podatkovni bazi ločene od nesreč, ki smo jih d
 * new-accident - vtič, ki ga sprejemamo na spletnem vmesniku in prenaša podatke o nesreči. To nesrečo nato prikažemo skupaj z ostalimi nesrečami.
 
 
-## 5) Planiranje poti
+## 5) Planiranje poti (DT-104)
 
 Implementirali smo funkcionalnost planiranja poti, ki uporablja zemljevid, na katerem so prikazane tudi aktualne prometne nesreče v Mariboru. Uporabniki lahko pregledajo optimalno pot in vidijo, ali so na poti zabeležene prometne nesreče. V takem primeru lahko pričakujejo zastoje in se odločijo za alternativno pot.
 
