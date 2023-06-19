@@ -1,8 +1,8 @@
 Tukaj imamo dokumentacijo nekaterih ključnih lastnosti aplikacije. Opisane so lastnosti in njihova implementacija.
 
-## 1) Uporabniki (DT-41, DT-109)
+## 1) Uporabniki
 
-V spletni storitvi imamo implementirano registracijo (**/login**) in prijavo (**/register**) uporabnikov, na spletnem vmesniku pa imamo implementirana vmesnika za prijavo iz registracijo.
+V spletni storitvi imamo implementirano registracijo (**/login**) in prijavo (**/register**) uporabnikov, na spletnem vmesniku pa imamo implementirana vmesnika za prijavo iz registracijo. (DT-105)
 
 ![image](https://github.com/feri-segmentation-fault/docs/assets/112256554/91bbcfbd-a8ea-44de-9d95-cf4d2dc3ebfe)
 ![image](https://github.com/feri-segmentation-fault/docs/assets/112256554/ffae4196-8c99-4e0d-b9f0-1d807b33fce0)
@@ -11,9 +11,9 @@ Za implementacijo smo uporabili **bcrypt** in **JWT žetone**.
 
 Ko se uporabnik registrira, njegovo geslo zašifriramo shranimo v podatkovno bazo. Ko se prijavi, pravilnost prijave preverimo s funkcijo **bcrypt.compare**. Tako dosežemo, da so gesla zašifrirana.
 
-Ko se uporabnik prijavi, se ustvari JWT žeton. Ta se pošlje nazaj odjemalcu preko cookies in ob vsaki nadaljni akciji uporabnika se uporabi njegov JWT žeton. V ta žeton pa shranimo udi podatek o tem, ali je uporabnik administrator. Če ni, potem mu ne dovolimo, da izvaja akcije, ki spreminjajo naše podatke (POST/UPDATE/DELETE).
+Ko se uporabnik prijavi, se ustvari JWT žeton (DT-41). Ta se pošlje nazaj odjemalcu preko cookies in ob vsaki nadaljni akciji uporabnika se uporabi njegov JWT žeton. V ta žeton pa shranimo udi podatek o tem, ali je uporabnik administrator. Če ni, potem mu ne dovolimo, da izvaja akcije, ki spreminjajo naše podatke (POST/UPDATE/DELETE).
 
-## 2) Prikaz nesreč na zemljevidu
+## 2) Prikaz nesreč na zemljevidu (DT-92)
 
 Implementirali smo zemljevid, ki prikazuje podatke o prometnih nesrečah na uporabniškem vmesniku, s ciljem vizualnega prikaza prometnih nesreč v Mariboru. Uporabniki lahko na zemljevidu vidijo, katera območja v Mariboru so bolj izpostavljena prometnim nesrečam.
 
@@ -21,7 +21,7 @@ Za implementacijo zemljevida smo uporabili knjižnico [Leaflet](https://leafletj
 
 Nesreče smo na zemljevid dodali v obliki marker cluster groups s pomočjo knjižnice [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster) in kot posamezne markerje, ki se razlikujejo glede na tip prometne nesreče. Uporabniku se ob levem kliku na "marker cluser group" na zemljevidu prikaže več nesreč v njegovem območju, ob levem kliku na marker se prikaže pojavno okno (popup) z dodatnimi informacijami o posamezni nesreči.
 
-Prikazu nesreč smo dodali možnost filtriranja po letu, vremenu in tipu nesreče. Uporabniku omogočamo vse tri naštete vrste filtriranje, z namenom, da na zemljevidu prikaže le njemu zeželjene oz. specifične nesreče.
+Prikazu nesreč smo dodali možnost filtriranja po letu, vremenu in tipu nesreče. Uporabniku omogočamo vse tri naštete vrste filtriranje, z namenom, da na zemljevidu prikaže le njemu zeželjene oz. specifične nesreče. (DT-99)
 
 ```js
 export function FilterByAccidentType(accidents: Accident[], accidentType: string[]): Accident[] {
@@ -39,7 +39,7 @@ export function FilterByWeatherCondition(accidents: Accident[], weatherStatus: s
 }
 ```
 
-## 3) Statistika in grafi
+## 3) Statistika in grafi (DT-98)
 
 Za potrebe statistike smo na spletni storitvi dodali poti, ki vračajo statistične podatke. Ti so naslednji:
 
