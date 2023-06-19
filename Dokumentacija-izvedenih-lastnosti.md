@@ -1,6 +1,6 @@
 Tukaj imamo dokumentacijo nekaterih ključnih lastnosti aplikacije. Opisane so lastnosti in njihova implementacija.
 
-## 1) Uporabniki
+## 1) Uporabniki (DT-41, DT-109)
 
 V spletni storitvi imamo implementirano registracijo (**/login**) in prijavo (**/register**) uporabnikov, na spletnem vmesniku pa imamo implementirana vmesnika za prijavo iz registracijo.
 
