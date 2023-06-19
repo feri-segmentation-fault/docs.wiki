@@ -23,7 +23,7 @@ Naša rešitev bo spletna aplikacija. Najprej bomo pridobili podatke in jih vnes
 
 ## 3) Funkcionalne zahteve projekta
 
-Predstavljenih imamo pet primerov uporabe naše aplikacije.
+Predstavljenih imamo pet funkcionalnih zahtev:
 
 1) Kot uporabnik želim imeti pregled nad statistiko o prometnih nesrečah, ki so se v preteklosti dogajale na izbrani lokaciji. Podatki naj bodo predstavljeni v obliki grafov. To vključuje statistiko o tem, kdo povzroča največ nesreč, kakšni so rezultati teh nesreč (samo materialna škoda, poškodbe, smrtne žrtve) in kakšne so okoliščine prometnih nesreč. S temi podatki bi lahko povečali nivo pazljivosti na cesti ob podobnih situacijah, kot takrat, ko so se zgodile nesreče.
 
